@@ -1,0 +1,6 @@
+{
+  "name": "GeoPulse Interactive Location Map",
+  "description": "An interactive map template showing real-time user location, coordinate telemetry, custom markers, and location search.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
